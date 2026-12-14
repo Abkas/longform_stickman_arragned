@@ -1,3 +1,10 @@
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset=".github/readme/phone-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset=".github/readme/wide-still.svg">
+  <source media="(max-width: 600px)" srcset=".github/readme/phone.svg">
+  <img src=".github/readme/wide.svg" width="100%" alt="Longform stickman: A topic becomes a researched, hand-drawn style explainer video">
+</picture>
+
 <div align="center">
 
 # 🖋️ longform_stickman_arragned
